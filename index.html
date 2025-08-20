@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flexbox Cells Макет</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      background: #E0BFEF; /* светло-лиловый фон страницы */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      font-family: sans-serif;
+    }
+    .wrapper {
+      background: #fff;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-gap: 20px;
+      border-radius: 8px;
+    }
+    .cell {
+      background: #8C4FCC; /* фиолетовый */
+      border-radius: 8px;
+      height: 150px;
+      display: flex;
+      /* По умолчанию: выравнивание и направление — централизованные. Будем переопределять в inline-стиле */
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+    .box {
+      width: 30px;
+      height: 30px;
+      background: #F59E0B; /* оранжевый */
+      margin: 4px;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="wrapper">
+    <!-- Пример: верхний ряд, разные конфигурации -->
+    <div class="cell" style="justify-content: flex-start; align-items: flex-start;">
+      <div class="box"></div><div class="box"></div><div class="box"></div>
+    </div>
+    <div class="cell" style="flex-direction: column; justify-content: flex-start;">
+      <div class="box"></div><div class="box"></div><div class="box"></div>
+    </div>
+    <div class="cell" style="justify-content: flex-start; align-items: flex-start;">
+      <div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div>
+    </div>
+    <div class="cell" style="justify-content: center; align-items: flex-start;">
+      <div class="box"></div><div class="box"></div><div class="box"></div>
+    </div>
+
+    <!-- Второй ряд -->
+    <div class="cell" style="justify-content: center; align-items: flex-start;">
+      <div class="box"></div><div class="box"></div><div class="box"></div>
+    </div>
+    <div class="cell" style="justify-content: center; align-items: center;">
+      <div class="box"></div><div class="box"></div><div class="box"></div>
+    </div>
+    <div class="cell" style="justify-content: flex-end; align-items: flex-start;">
+      <div class="box"></div><div class="box"></div><div class="box"></div>
+    </div>
+    <div class="cell" style="justify-content: space-between; align-items: flex-start;">
+      <div class="box"></div><div class="box"></div><div class="box"></div>
+    </div>
+
+    <!-- Третий ряд -->
+    <div class="cell" style="justify-content: space-around; align-items: flex-start;">
+      <div class="box"></div><div class="box"></div><div class="box"></div>
+    </div>
+    <div class="cell" style="justify-content: flex-start; align-items: center;">
+      <div class="box"></div><div class="box"></div><div class="box"></div>
+    </div>
+    <div class="cell" style="justify-content: center; align-items: center;">
+      <div class="box"></div><div class="box"></div><div class="box"></div>
+    </div>
+    <div class="cell" style="justify-content: flex-end; align-items: flex-start;">
+      <div class="box"></div><div class="box"></div><div class="box"></div>
+    </div>
+  </div>
+
+</body>
+</html>
